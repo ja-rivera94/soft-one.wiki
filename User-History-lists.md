@@ -1,0 +1,16 @@
+| Code                 | Name     | Description     | Responsible     | 
+|----------|-------------|------|------|
+|US001 | Create activities | As a user, I want to create an activity so that be able to assign travelers. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US002 | Edit activities | As a user, I want to edit an activity so that updates or corrects its information. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US003 | View activity information | As a user, I want to open an activity so that view the expenses associated with an activity. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US004 | Finish an activity | As a user, I want to finish an activity so that deny its modification. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US005 | Delete an activity | As a user, I want to delete the activity so that updates o corrects its information. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US006 | Create travelers | As a User, I want to create travelers so that assign them to different kinds of activities. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US007 | Edit travelers information | As a user, I want to edit a traveler so that updates o corrects its information. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US008 | Deleter travelers |  As a user, I want to delete a traveler so that update o correct its information. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US009 | Assign travelers to activities | As a user, I want to associate travelers with activities so that register and share expenses. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US010 | Create expense | As a user, I want to create an expense so that relate it to a specific activity. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US011 | Delete an expense | As a user, I want to delete an expense so that updates o corrects its information. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US012 | Edit an expense | As a user, I want to edit an expense so that updates o corrects its information. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US013 | Expenses travelers report | As a user, I want to view a report of the expenses of the travelers to see how much each one has spent. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94
+|US014 | Compensation travelers report| As a user I want to view a report of expenses compensation so that shared equally among them. This HU is necessary because it is part of the most important functionalities of the system. | @ja-rivera94 
